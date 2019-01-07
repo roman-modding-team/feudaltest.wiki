@@ -1,0 +1,7 @@
+-rebalance all the existing weapons and armor
+-add in many new medieval weapons and armors
+-replace the ctf mods with a modified factions mod
+-redo the alchemy mod, instead of it being for potions it would be more medicinal
+-more medieval medicine such as leeches found in swamps and bleeding
+-some way to add a coat of arms to armor (maybe custom armor coat of arms for each extablished kingdom/empire?
+-horse armor and "cavalry" weapons like lances that do more damage if the player is on horseback
